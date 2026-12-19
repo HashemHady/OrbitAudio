@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6EA44D1195DD6475A130C097 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 346D91D6DDA8BF0866D8B703 /* LICENSE */; };
+		01FE63E2732F198C300DAA22 /* AutoEq-LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 14986450DB69D6AE23186661 /* AutoEq-LICENSE */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		83162AB5B164DCB5B0F6344A /* Orbit Audio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Orbit Audio.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2DEEDA4E91992025F3B7F47 /* OrbitAudioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OrbitAudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		346D91D6DDA8BF0866D8B703 /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		14986450DB69D6AE23186661 /* AutoEq-LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = "AutoEq-LICENSE"; sourceTree = "<group>"; };
+		62DC54D9129D98A6B2BA1A45 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Signing.xcconfig; path = Config/Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6E0B9967A8CB1A8EA2844CAE /* Exceptions for "OrbitAudio" folder in "OrbitAudio" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FDC50D3D0476F5130A4E5875 /* OrbitAudio */;
+		};
+		56D78E26A54DA27C14347CA0 /* Exceptions for "OrbitAudio" folder in "OrbitAudioTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Info.plist,
+			);
+			target = 21FD0D8F3C5F7DE884F1CFF5 /* OrbitAudioTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		42F96EB0C3F3E5A440307DC9 /* OrbitAudio */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6E0B9967A8CB1A8EA2844CAE /* Exceptions for "OrbitAudio" folder in "OrbitAudio" target */,
+				56D78E26A54DA27C14347CA0 /* Exceptions for "OrbitAudio" folder in "OrbitAudioTests" target */,
+			);
+			path = OrbitAudio;
+			sourceTree = "<group>";
+		};
+		5D5C96AA7F22BBDDE28EA9BC /* OrbitAudioTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OrbitAudioTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		69062C4F7C6ECC81908D1DEA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2E9AD94BF4FF2EEB8C9DB4C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AC98964C534F5BFF6B3B4820 = {
+			isa = PBXGroup;
+			children = (
+				42F96EB0C3F3E5A440307DC9 /* OrbitAudio */,
+				5D5C96AA7F22BBDDE28EA9BC /* OrbitAudioTests */,
+				62DC54D9129D98A6B2BA1A45 /* Signing.xcconfig */,
+				346D91D6DDA8BF0866D8B703 /* LICENSE */,
+				14986450DB69D6AE23186661 /* AutoEq-LICENSE */,
+				1B6D55FBE990BD55B93A8094 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B6D55FBE990BD55B93A8094 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83162AB5B164DCB5B0F6344A /* Orbit Audio.app */,
+				A2DEEDA4E91992025F3B7F47 /* OrbitAudioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FDC50D3D0476F5130A4E5875 /* OrbitAudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D9DCE3415F2BB10EE2F256C /* Build configuration list for PBXNativeTarget "OrbitAudio" */;
+			buildPhases = (
+				FF0AACCFBE1D05B1ACF842B5 /* Sources */,
+				69062C4F7C6ECC81908D1DEA /* Frameworks */,
+				267EAFEE30EF46A8B7F50713 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				42F96EB0C3F3E5A440307DC9 /* OrbitAudio */,
+			);
+			name = OrbitAudio;
+			productName = OrbitAudio;
+			productReference = 83162AB5B164DCB5B0F6344A /* Orbit Audio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		21FD0D8F3C5F7DE884F1CFF5 /* OrbitAudioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70C8B194D40D3E084025F622 /* Build configuration list for PBXNativeTarget "OrbitAudioTests" */;
+			buildPhases = (
+				1DEB7D824BB3AE7A85C30B53 /* Sources */,
+				B2E9AD94BF4FF2EEB8C9DB4C /* Frameworks */,
+				7E75666270744B6037B1423E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				42F96EB0C3F3E5A440307DC9 /* OrbitAudio */,
+				5D5C96AA7F22BBDDE28EA9BC /* OrbitAudioTests */,
+			);
+			name = OrbitAudioTests;
+			productName = OrbitAudioTests;
+			productReference = A2DEEDA4E91992025F3B7F47 /* OrbitAudioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B1830E5FE168174A11E6A714 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					FDC50D3D0476F5130A4E5875 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					21FD0D8F3C5F7DE884F1CFF5 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 5A9DF5952688FCE8CEAD0FA2 /* Build configuration list for PBXProject "OrbitAudio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AC98964C534F5BFF6B3B4820;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1B6D55FBE990BD55B93A8094 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FDC50D3D0476F5130A4E5875 /* OrbitAudio */,
+				21FD0D8F3C5F7DE884F1CFF5 /* OrbitAudioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		267EAFEE30EF46A8B7F50713 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6EA44D1195DD6475A130C097 /* LICENSE in Resources */,
+				01FE63E2732F198C300DAA22 /* AutoEq-LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E75666270744B6037B1423E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF0AACCFBE1D05B1ACF842B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1DEB7D824BB3AE7A85C30B53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E4C5A0EBF7E6FB863E0EC239 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 62DC54D9129D98A6B2BA1A45 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2BD5D14962C1954F9915BAF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 62DC54D9129D98A6B2BA1A45 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		679E9572D4671FE789150BC6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				EXECUTABLE_NAME = OrbitAudio;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OrbitAudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.hashem.OrbitAudio;
+				PRODUCT_MODULE_NAME = OrbitAudio;
+				PRODUCT_NAME = "Orbit Audio";
+			};
+			name = Debug;
+		};
+		199A125B87B38AC1C9B9656E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				EXECUTABLE_NAME = OrbitAudio;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OrbitAudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.hashem.OrbitAudio;
+				PRODUCT_MODULE_NAME = OrbitAudio;
+				PRODUCT_NAME = "Orbit Audio";
+			};
+			name = Release;
+		};
+		ECE7D3CA86B5B8ED60BA2A7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.hashem.OrbitAudioTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ORBIT_UI_HARNESS";
+			};
+			name = Debug;
+		};
+		0EAC60B61DC2897EBCB7EEAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.hashem.OrbitAudioTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ORBIT_UI_HARNESS";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5A9DF5952688FCE8CEAD0FA2 /* Build configuration list for PBXProject "OrbitAudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4C5A0EBF7E6FB863E0EC239 /* Debug */,
+				2BD5D14962C1954F9915BAF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2D9DCE3415F2BB10EE2F256C /* Build configuration list for PBXNativeTarget "OrbitAudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				679E9572D4671FE789150BC6 /* Debug */,
+				199A125B87B38AC1C9B9656E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		70C8B194D40D3E084025F622 /* Build configuration list for PBXNativeTarget "OrbitAudioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECE7D3CA86B5B8ED60BA2A7B /* Debug */,
+				0EAC60B61DC2897EBCB7EEAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B1830E5FE168174A11E6A714 /* Project object */;
+}

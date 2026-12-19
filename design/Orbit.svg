@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Orbit</title>
+<defs>
+  <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#707273"/><stop offset=".4" stop-color="#303234"/><stop offset="1" stop-color="#121315"/></linearGradient>
+  <radialGradient id="graphite" cx=".35" cy="-.15" r="1.15"><stop stop-color="#383b3c"/><stop offset=".65" stop-color="#141517"/><stop offset="1" stop-color="#08090a"/></radialGradient>
+  <linearGradient id="silver" x2=".38" y2="1"><stop stop-color="#ffffff"/><stop offset=".53" stop-color="#e9edef"/><stop offset="1" stop-color="#abb2b8"/></linearGradient>
+  <linearGradient id="mint" x2=".35" y2="1"><stop stop-color="#b6ffeb"/><stop offset=".55" stop-color="#79d7bb"/><stop offset="1" stop-color="#46a88e"/></linearGradient>
+  <path id="tile" d="M 380 100 H 644 C 742 100 789 100 843 135 C 863 148 876 161 889 181 C 924 235 924 282 924 380 V 644 C 924 742 924 789 889 843 C 876 863 863 876 843 889 C 789 924 742 924 644 924 H 380 C 282 924 235 924 181 889 C 161 876 148 863 135 843 C 100 789 100 742 100 644 V 380 C 100 282 100 235 135 181 C 148 161 161 148 181 135 C 235 100 282 100 380 100 Z"/>
+</defs>
+<use href="#tile" fill="url(#edge)"/>
+<use href="#tile" transform="translate(5 5) scale(.990234375)" fill="url(#graphite)"/>
+<g transform="translate(51.2 51.2) scale(.9)"><g fill="none" stroke-width="66" transform="rotate(32 512 512)">
+  <ellipse cx="387" cy="512" rx="151" ry="258" stroke="url(#mint)"/>
+  <ellipse cx="512" cy="512" rx="151" ry="258" stroke="url(#silver)"/>
+  <ellipse cx="637" cy="512" rx="151" ry="258" stroke="url(#silver)"/>
+</g>
+</g>
+</svg>

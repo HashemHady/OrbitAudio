@@ -1,0 +1,8 @@
+// Default: ad-hoc signing, so anyone can build without an Apple account.
+// macOS asks for the audio capture permission again after each ad-hoc build. To keep it,
+// create Config/Signing.local.xcconfig (git-ignored) with your own identity, for example:
+//   CODE_SIGN_IDENTITY = Apple Development
+//   DEVELOPMENT_TEAM = ABCDE12345
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+#include? "Signing.local.xcconfig"

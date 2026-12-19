@@ -1,0 +1,55 @@
+# Local builds, release packages and diagnostics
+build/
+.build/
+dist/
+DerivedData/
+*.app/
+*.dmg
+*.pkg
+*.zip
+*.dSYM/
+*.xcarchive/
+*.log
+*.crash
+*.ips
+*.profraw
+*.trace/
+*.xcresult/
+*.wav
+*.caf
+*.aiff
+*.pcm
+*.raw
+# Machine-specific files
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+.vscode/
+.idea/
+.worktrees/
+__pycache__/
+.venv/
+# Local configuration and signing materials
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keychain*
+.netrc
+# Private design explorations and QA records
+/sketches/
+/docs/evidence/
+/docs/plans/
+/docs/hardware-checklist.md
+
+# Personal signing identity for local builds
+Config/Signing.local.xcconfig
